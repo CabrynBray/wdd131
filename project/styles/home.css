@@ -1,0 +1,184 @@
+/* HERO SECTION */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 25px;
+}
+
+.hero-text h2 {
+    font-size: 2.8rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.small-heading {
+    color: #26523e;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+}
+
+/* WHY SQUASH */
+.why-squash {
+    background-color: white;
+    padding: 40px 25px;
+    text-align: center;
+}
+
+.why-squash h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.why-squash>p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #D5E6D8;
+    padding: 25px;
+    border-radius: 5px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #315B48;
+}
+
+/* INTEREST SECTION */
+.interest-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    gap: 30px;
+    padding: 50px 25px;
+}
+
+.interest-text {
+    position: relative;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    padding: 35px;
+    overflow: hidden;
+}
+
+/* FORT WORTH BACKGROUND IMAGE */
+.fort-worth-background {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    opacity: 0.25;
+    z-index: 0;
+}
+
+.interest-content {
+    position: relative;
+    z-index: 1;
+}
+
+.interest-content h2 {
+    color: #142C27;
+    font-size: 2rem;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.interest-content p {
+    color: #142C27;
+    margin-bottom: 15px;
+}
+
+/* INTEREST FORM */
+.interest-form {
+    background-color: #D5E6D8;
+    padding: 25px;
+    border-radius: 5px;
+}
+
+.interest-form h2 {
+    margin-bottom: 15px;
+}
+
+/* SUPPORT SECTION */
+.support-section {
+    background-color: #142C27;
+    color: white;
+    text-align: center;
+    padding: 45px 25px;
+}
+
+.support-section h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.support-section p {
+    max-width: 600px;
+    margin: auto;
+}
+
+.light-button {
+    background-color: #D5E6D8;
+    color: #142C27;
+    margin: 15px 8px 0;
+}
+
+.light-button:hover {
+    background-color: white;
+}
+
+/* MOBILE VIEW */
+@media screen and (max-width: 700px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+    }
+
+    .hero-text h2 {
+        font-size: 2rem;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .interest-section {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 30px 20px;
+    }
+
+    .interest-text {
+        min-height: 280px;
+        padding: 25px;
+    }
+
+    .interest-content h2 {
+        font-size: 1.7rem;
+    }
+}
